@@ -66,7 +66,7 @@ want to restore access.</p>
   <tr><th>What</th><th>Why</th><th>Kept where</th></tr>
   <tr><td>Email address (only if you create an account or sign in)</td><td>To create and secure your account, verify a subscription you bought, and send sign-in codes</td><td>Our server (back.loturi.app)</td></tr>
   <tr><td>Password (stored only as a secure, one-way hash)</td><td>To protect your account</td><td>Our server</td></tr>
-  <tr><td>Subscription &amp; purchase status</td><td>To unlock the subscription you bought and keep it in sync</td><td>Google Play &amp; our subscription provider (Adapty)</td></tr>
+  <tr><td>Subscription &amp; purchase status</td><td>To unlock the subscription you bought and keep it in sync</td><td>Our payment processor (Solidgate)</td></tr>
   <tr><td>Anonymous usage events (e.g. a screen opened, a story started)</td><td>To understand what helps people rest and to fix problems</td><td>Our analytics provider (Amplitude), without your name or email</td></tr>
   <tr><td>Feedback you send (and an email, only if you add one)</td><td>To read your note and, if you asked, reply</td><td>Our server</td></tr>
   <tr><td>Basic technical logs (e.g. IP address, device type) when the app loads audio or talks to our server</td><td>Security, reliability, and abuse prevention</td><td>Our server &amp; content delivery network (Cloudflare)</td></tr>
@@ -81,14 +81,14 @@ want to restore access.</p>
 </ul>
 
 <h2>Payments</h2>
-<p>Subscriptions are purchased and billed through <strong>Google Play</strong>. We never see or
-store your full card number — Google handles payment. We receive only whether your subscription is
-active, through Google Play and our subscription provider, Adapty.</p>
+<p>Subscriptions are purchased on our website and billed through <strong>Solidgate</strong>, our
+payment processor. We never see or store your full card number — Solidgate handles payment. We
+receive only whether your subscription is active. The app itself sells nothing and contains no
+in-app purchases.</p>
 
 <h2>Services that help run Loturi</h2>
 <ul>
-  <li><strong>Google Play</strong> — payments and subscription management.</li>
-  <li><strong>Adapty</strong> — keeps your subscription status in sync (no name or email is sent to Adapty).</li>
+  <li><strong>Solidgate</strong> — processes subscription payments made on our website.</li>
   <li><strong>Amplitude</strong> — anonymous product analytics.</li>
   <li><strong>Brevo</strong> — sends the one-time sign-in codes to your email.</li>
   <li><strong>Cloudflare</strong> — delivers audio and images quickly and securely.</li>
@@ -106,7 +106,7 @@ to it from our server.</p>
       <a href="mailto:support@loturi.app">support@loturi.app</a> and we will delete it for you.</li>
   <li><strong>Access or correct your data:</strong> email us and we will help.</li>
   <li><strong>Use the app privately:</strong> stay in guest mode and give us no email at all.</li>
-  <li><strong>Manage or cancel a subscription:</strong> in Google Play → Subscriptions.</li>
+  <li><strong>Manage or cancel a subscription:</strong> in the app under Settings → Membership, or email us.</li>
 </ul>
 <p class="fine">Depending on where you live (for example, the EEA/UK under GDPR, or California under
 the CCPA/CPRA), you may have additional rights such as access, correction, deletion, and objection.
